@@ -1,16 +1,8 @@
-# Prerequisites
-*.d
-
+### C
 # Object files
 *.o
-*.ko
 *.obj
 *.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
 
 # Precompiled Headers
 *.gch
@@ -21,8 +13,6 @@
 *.a
 *.la
 *.lo
-
-# Shared objects (inc. Windows DLLs)
 *.dll
 *.so
 *.so.*
@@ -31,25 +21,45 @@
 # Executables
 *.exe
 *.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+
+# Linker output
+*.ilk
+*.map
+*.exp
 
 # Debug files
 *.dSYM/
-*.su
 *.idb
 *.pdb
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+### Objective-C
+# Xcode user settings
+xcuserdata/
 
-# debug information files
-*.dwo
+# Xcode build data
+DerivedData/
+
+# Obj-C/Swift specific
+*.hmap
+
+# App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
